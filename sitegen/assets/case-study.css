@@ -1,0 +1,15 @@
+
+  /* ---------- portfolio link: this site is a concept redesign, so point visitors to the case study ---------- */
+  .case-study{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:70;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 6px 6px 16px;border-radius:40px;background:var(--card);color:#fff;font-family:'Space Grotesk',system-ui,sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 14px 30px -12px rgba(0,0,0,.45);transition:transform .2s,background .2s}
+  .case-study small{font-family:'Inter',system-ui,sans-serif;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#b9b5ae}
+  .case-study b{width:32px;height:32px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:15px;transition:transform .2s}
+  .case-study:hover{transform:translateY(-2px);background:#000}
+  .case-study:hover b{transform:rotate(45deg)}
+  .case-study:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+  @media(max-width:1000px){
+    /* sit above the bottom tab bar */
+    .case-study{bottom:calc(68px + 12px + env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right));font-size:13px}
+    .case-study small{display:none}
+  }
+  @media(prefers-reduced-motion:reduce){.case-study,.case-study b{transition:none}}
+  @media print{.case-study{display:none}}

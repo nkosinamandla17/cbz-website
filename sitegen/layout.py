@@ -90,6 +90,13 @@ FOOTER = f"""<footer>
 </footer>"""
 
 
+CASE_STUDY_URL = "https://nkosi-portfolio-repo.vercel.app/cbz-case-study.html"
+
+CASE_STUDY_LINK = f"""<a class="case-study" href="{CASE_STUDY_URL}" target="_blank" rel="noopener" aria-label="Read the UX case study for this redesign (opens in a new tab)">
+  <small>Concept redesign</small>UX case study<b aria-hidden="true">&#8599;</b>
+</a>"""
+
+
 def document(title, header_html, body, mobile_nav_html, script_html="", extra_css=""):
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -101,12 +108,13 @@ def document(title, header_html, body, mobile_nav_html, script_html="", extra_cs
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>{load_asset("site.css")}{load_asset("mobile.css")}{extra_css}</style>
+<style>{load_asset("site.css")}{load_asset("mobile.css")}{load_asset("case-study.css")}{extra_css}</style>
 </head>
 <body>
 {header_html}
 {body}
 {FOOTER}
+{CASE_STUDY_LINK}
 {mobile_nav_html}
 {script("nav.js")}{script_html}
 </body>

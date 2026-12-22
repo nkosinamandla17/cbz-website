@@ -256,6 +256,22 @@
   @media(max-width:350px){.signin{padding:10px 14px;font-size:13px}.tabbar>*{font-size:11px}.tabbar .tab-main{font-size:10px}}
   @keyframes sheet-up{from{transform:translateY(100%)}to{transform:none}}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+  /* ---------- portfolio link: this site is a concept redesign, so point visitors to the case study ---------- */
+  .case-study{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:70;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 6px 6px 16px;border-radius:40px;background:var(--card);color:#fff;font-family:'Space Grotesk',system-ui,sans-serif;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 14px 30px -12px rgba(0,0,0,.45);transition:transform .2s,background .2s}
+  .case-study small{font-family:'Inter',system-ui,sans-serif;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#b9b5ae}
+  .case-study b{width:32px;height:32px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:15px;transition:transform .2s}
+  .case-study:hover{transform:translateY(-2px);background:#000}
+  .case-study:hover b{transform:rotate(45deg)}
+  .case-study:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+  @media(max-width:1000px){
+    /* sit above the bottom tab bar */
+    .case-study{bottom:calc(68px + 12px + env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right));font-size:13px}
+    .case-study small{display:none}
+  }
+  @media(prefers-reduced-motion:reduce){.case-study,.case-study b{transition:none}}
+  @media print{.case-study{display:none}}
 </style>
 </head>
 <body>
@@ -354,6 +370,9 @@
   </div>
   <div class="copy">Copyright &copy; 2026 CBZ Holdings. All Rights Reserved. &nbsp;A Member of the Deposit Protection Scheme.</div>
 </footer>
+<a class="case-study" href="https://nkosi-portfolio-repo.vercel.app/cbz-case-study.html" target="_blank" rel="noopener" aria-label="Read the UX case study for this redesign (opens in a new tab)">
+  <small>Concept redesign</small>UX case study<b aria-hidden="true">&#8599;</b>
+</a>
 <nav class="tabbar" aria-label="Main">
   <a href="index.html" data-page="home"><svg class="i" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Home</span></a>
   <a href="banking.html" data-page="banking"><svg class="i" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg><span>Banking</span></a>
