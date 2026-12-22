@@ -1,0 +1,5 @@
+# Build tooling: only the generated site is deployed
+sitegen
+build_site.py
+__pycache__
+.qodo
